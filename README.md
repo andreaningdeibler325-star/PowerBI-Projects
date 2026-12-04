@@ -27,22 +27,21 @@ Through hands-on practice, I aim to transform raw data into meaningful insights,
 |---|---|---|
 | [Project 1](Project1/) | Financial Analytics | Completed |
 | [Project 2](Project2/) | Projects Performance Analytics | Completed |
-| [Project 3a](Project3a/) | HR Employment Analysis | Completed |
-| Project 3b | IBM HR Employee Attrition & Performance Analytics | Planned |
-| [Project 4](Project4/) | Support Tickets Data Analysis | Completed |
-| Project 5 | Student Performance Analytics | Planned |
+| [Project 3](Project3/) | HR Employment Analysis | Completed |
+| [Project 4](Projec4/) | IBM HR Employee Attrition & Performance Analytics | Completed |
+| [Project 5](Project5/) | Support Tickets Data Analysis | Completed |
 | Project 6 | SaaS Subscription Analytics | Planned |
-| Project 7 | Supply Chain Analytics | Planned |
-| Project 8 | E-Commerce Analytics | Planned |
-| Project 9 | Customer Support Analytics | Planned |
-| Project 10 | Retail Inventory Analytics | Planned |
-| Project 11 | Marketing Campaign Analytics | Planned |
-| Project 12 | Real Estate Analytics | Planned |
-| Project 13 | Restaurant Sales Analytics | Planned |
-| Project 14 | Social Media Analytics | Planned |
-| Project 15 | Health & Fitness Analytics | Planned |
+| Project 7 | Student Performance Analytics | Planned |
+| Project 8 | Supply Chain Analytics | Planned |
+| Project 9 | E-Commerce Analytics | Planned |
+| Project 10 | Customer Support Analytics | Planned |
+| Project 11 | Retail Inventory Analytics | Planned |
+| Project 12 | Marketing Campaign Analytics | Planned |
+| Project 13 | Real Estate Analytics | Planned |
+| Project 14 | Restaurant Sales Analytics | Planned |
+| Project 15 | Social Media Analytics | Planned |
+| Project 16 | Health & Fitness Analytics | Planned |
 
-Project 3b is a supplementary HR analytics project. Future project topics may be refined as the portfolio develops.
 
 ## Technologies and Technical Skills
 
