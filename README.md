@@ -28,7 +28,7 @@ Through hands-on practice, I aim to transform raw data into meaningful insights,
 | [Project 1](Project1/) | Financial Analytics | Completed |
 | [Project 2](Project2/) | Projects Performance Analytics | Completed |
 | [Project 3](Project3/) | HR Employment Analysis | Completed |
-| [Project 4](Projec4/) | IBM HR Employee Attrition & Performance Analytics | Completed |
+| [Project 4](Project4/) | IBM HR Employee Attrition & Performance Analytics | Completed |
 | [Project 5](Project5/) | Support Tickets Data Analysis | Completed |
 | Project 6 | SaaS Subscription Analytics | Planned |
 | Project 7 | Student Performance Analytics | Planned |
