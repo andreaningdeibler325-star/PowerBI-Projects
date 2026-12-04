@@ -37,7 +37,7 @@ The dataset is fictional and intended for educational and analytical purposes. I
 
 Six KPI cards summarize workforce size, attrition, retention, and average employee age.
 
-![Executive Overview](Screenshots/01-Executive%20Overview.png)
+![Executive Overview](Screenshots/01-Executive-Overview.png)
 
 ### Page 2 — Demographics & Compensation
 
