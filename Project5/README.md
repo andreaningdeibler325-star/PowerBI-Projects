@@ -282,7 +282,7 @@ This experience reinforced an important BI development principle:
 
 **Power BI report development completed — November 27, 2026.**
 
-Project 4 of my professional Power BI analytics portfolio.
+Project 5 of my professional Power BI analytics portfolio.
 
 **Practice makes perfect. Continuous learning leads to professional excellence.**
 
